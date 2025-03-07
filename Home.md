@@ -58,7 +58,7 @@ The project is divided into **backend** and **frontend** directories.
 1. Clone the repository:
 
 ```bash
-git clone [<repository-url>](https://github.com/biniyam-kefyalew/todos.git)
+git clone https://github.com/biniyam-kefyalew/todos.git
 cd todos/backend
 ```
 
@@ -93,7 +93,7 @@ npm install zustand react-router-dom @mantine/core @mantine/hooks
 3. Start the React development server:
 
 ```bash
-npm start
+npm run dev
 ```
 
 The frontend will be available at `http://localhost:3000/`.
